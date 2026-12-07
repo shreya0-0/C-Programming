@@ -1,0 +1,11 @@
+Experiment 13
+
+Aim:
+To write a C program to count the total number of digits in a given number and print the reverse of the number using a while loop.
+
+Concepts covered:
+- While Loop: Used to repeatedly execute statements until the number becomes zero.
+- Modulo Operator (%): Used to extract the last digit of the number.
+- Division Operator (/): Used to remove the last digit of the number.
+- Counter Variable: Used to count the total number of digits.
+- Reverse Number Logic: Used to reverse the number by multiplying the previous reverse by 10 and adding the extracted digit.

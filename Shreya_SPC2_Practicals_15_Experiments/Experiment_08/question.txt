@@ -1,0 +1,18 @@
+Experiment 08
+
+Aim:
+See the practical document for the experiment aim.
+
+Concepts covered:
+- 1. Ternary Operator (?:)
+- The ternary operator is a conditional operator used as a shorter alternative to an if-else statement.
+- Syntax:
+- condition ? expression1 : expression2;
+- If the condition is true, expression1 is executed.
+- If the condition is false, expression2 is executed.
+- Example:
+- max = (a > b) ? a : b;
+- 2. Finding Maximum of Three Numbers
+- We can use nested ternary operators to compare three numbers.
+- max = (a > b) ? ((a > c) ? a : c) : ((b > c) ? b : c);
+- This compares the three numbers and stores the largest value in max.
