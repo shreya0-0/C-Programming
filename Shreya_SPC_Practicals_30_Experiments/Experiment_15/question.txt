@@ -1,0 +1,4 @@
+Experiment 15
+
+Aim(s):
+1. To write a C program to check whether an input alphabet is a vowel or consonant using the switch-case statement.

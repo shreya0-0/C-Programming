@@ -1,0 +1,4 @@
+Experiment 30
+
+Aim(s):
+1. To write and execute a menu-driven C program to demonstrate the use of built-in string functions such as strlen(), strcat(), strcpy(), strcmp(), and strrev().

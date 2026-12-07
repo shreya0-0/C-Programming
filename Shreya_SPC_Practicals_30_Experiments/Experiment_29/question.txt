@@ -1,0 +1,4 @@
+Experiment 29
+
+Aim(s):
+1. To write and execute a C program to store and display the information of five employees using both concepts: array of structures and array within a structure.

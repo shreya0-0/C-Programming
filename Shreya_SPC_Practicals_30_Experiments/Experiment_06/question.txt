@@ -1,0 +1,4 @@
+Experiment 06
+
+Aim(s):
+1. To write a C program that demonstrates different data types and type modifiers. To display the memory size of variables using the sizeof() operator and perform basic arithmetic operations.

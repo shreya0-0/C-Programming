@@ -1,0 +1,4 @@
+Experiment 07
+
+Aim(s):
+1. To write a C program to perform different types of operations, including arithmetic, relational, logical, assignment, increment/decrement, and bitwise operations, and display their results clearly.

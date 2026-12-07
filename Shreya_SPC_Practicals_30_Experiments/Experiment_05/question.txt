@@ -1,0 +1,4 @@
+Experiment 05
+
+Aim(s):
+1. To write a C program to declare variables of different data types (int, float, char) and constants, assign values, and display them. Also, understand variable naming conventions and scope in C.

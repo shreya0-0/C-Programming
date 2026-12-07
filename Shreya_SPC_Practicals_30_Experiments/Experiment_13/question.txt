@@ -1,0 +1,4 @@
+Experiment 13
+
+Aim(s):
+1. To write a C program to count the total number of digits in a given number and print the reverse of the number using a while loop.

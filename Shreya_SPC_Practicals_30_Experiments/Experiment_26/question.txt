@@ -1,0 +1,4 @@
+Experiment 26
+
+Aim(s):
+1. To write and execute a C program using structures to store the details of multiple students in an array and display their information.

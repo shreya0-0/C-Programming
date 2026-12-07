@@ -1,0 +1,4 @@
+Experiment 09
+
+Aim(s):
+1. To write a C program to evaluate the following mathematical equations using arithmetic operators and mathematical functions.

@@ -1,0 +1,4 @@
+Experiment 17
+
+Aim(s):
+1. To write a C program to print a multiplication table pattern from 1 to 6 using nested for loops.

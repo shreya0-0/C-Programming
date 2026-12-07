@@ -1,0 +1,6 @@
+Experiment 18
+
+Aim(s):
+1. To write a C program to print the first 10 numbers of the Fibonacci series using a for loop.
+2. To write a C program to calculate the sum of all even numbers from 1 to N using a for loop.
+3. To write a C program to demonstrate the use of break, continue and goto statements in a loop.

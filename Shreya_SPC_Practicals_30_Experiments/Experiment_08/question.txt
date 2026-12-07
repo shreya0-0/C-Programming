@@ -1,0 +1,4 @@
+Experiment 08
+
+Aim(s):
+1. To write a C program using the ternary operator to find the maximum of three numbers. Also, demonstrate type casting between int, float, and char data types.

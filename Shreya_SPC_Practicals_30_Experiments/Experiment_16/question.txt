@@ -1,0 +1,4 @@
+Experiment 16
+
+Aim(s):
+1. Write a program to print the following patterns: (a) left-aligned triangle of stars, (b) right-aligned triangle of stars (6 rows each).

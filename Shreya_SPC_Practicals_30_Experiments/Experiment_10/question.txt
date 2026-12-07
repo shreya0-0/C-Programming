@@ -1,0 +1,4 @@
+Experiment 10
+
+Aim(s):
+1. To write a C program that calculates a student's grade based on marks using if-else and else-if ladder statements. Also, implement a switch-case statement to display remarks according to the grade obtained.
